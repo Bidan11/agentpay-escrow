@@ -1,0 +1,48 @@
+{
+  "network": "stellar-testnet",
+  "accounts": {
+    "buyer_agent": "GA57543JKLAT4N2EKYNDXFPIJLODUBWL4DBWUSPSKKT6POMB22NTZHZS",
+    "worker": "GBEM3QDDTNGYVSRVPPSMAGHTKL3AVPWUE3UPJQPUMNRSCUX6QLHAT4CY",
+    "verifier_agent": "GAEQKF4A7AFNTMZCUFMDSFDR3NMOD3VZPYA7GYOZPTDDOOSJZFS3KKCY"
+  },
+  "tasks": [
+    {
+      "title": "Write a product summary",
+      "description": "Summarize AgentPay Escrow in at least 30 words, mentioning escrow and Stellar.",
+      "budget_xlm": 25,
+      "buyer": "GA57543JKLAT4N2EKYNDXFPIJLODUBWL4DBWUSPSKKT6POMB22NTZHZS",
+      "worker": "GBEM3QDDTNGYVSRVPPSMAGHTKL3AVPWUE3UPJQPUMNRSCUX6QLHAT4CY",
+      "verifier": "GAEQKF4A7AFNTMZCUFMDSFDR3NMOD3VZPYA7GYOZPTDDOOSJZFS3KKCY",
+      "task_id": "92740566",
+      "status": "released",
+      "escrow_account": "GCX3HVRRSWT63ZOINTFJ3OBWBWD2NT27CMITTENR4KTCLUXSBYC46QLQ",
+      "deliverable_hash": "a940849812a39096bc171c7e7532754d2e9517a068eb58dc248664ebd907ec56",
+      "tx_hashes": {
+        "fund": "01ab21226530560f0a012fa19d8f1187477e8a91ca5c83132cfa5aad13d16b09",
+        "lock": "c4aa51284724e7328c826c4c592c09978eeffd9625241260b898a996d16e8235",
+        "deliver": "fde7d819dca7f8819fac3f9aa972de9e2db5910f8049b48ee0d189ea5ccbb319",
+        "release": "6d637ae1ab436ab3e41ee4fa5c1f5d4c05af40aacb830a43eda50fa0c6770c39"
+      },
+      "created_at": 1797425184.196144
+    },
+    {
+      "title": "Write a launch announcement",
+      "description": "At least 40 words mentioning the launch date.",
+      "budget_xlm": 10,
+      "buyer": "GA57543JKLAT4N2EKYNDXFPIJLODUBWL4DBWUSPSKKT6POMB22NTZHZS",
+      "worker": "GBEM3QDDTNGYVSRVPPSMAGHTKL3AVPWUE3UPJQPUMNRSCUX6QLHAT4CY",
+      "verifier": "GAEQKF4A7AFNTMZCUFMDSFDR3NMOD3VZPYA7GYOZPTDDOOSJZFS3KKCY",
+      "task_id": "0215ae65",
+      "status": "refunded",
+      "escrow_account": "GBSNZAIP7QAODRLYZZD4B66YGUTAQCSFMXVAKNCEYPGTZYI4EACC3XWO",
+      "deliverable_hash": "306650a6bff0e4d5b191b709036c04054d0a6c2669edc2dc38260fb9101be487",
+      "tx_hashes": {
+        "fund": "620f2a885c098f9148ba0e5e300ad554c7812bd3906da2e9e993abf7cc171119",
+        "lock": "dc311ab2b7e44e3edeab9e0cc0cf4cee7f0c047d5efb0469bda40523c2848d3a",
+        "deliver": "0622615b6eebe80fb5428407a6bb6e4b6d3d767db3603565e84cf60ad101465a",
+        "refund": "9887d376c2ea3e5f1b46ea97063ad7691a6403f0256096e29e94114fd4f6daf6"
+      },
+      "created_at": 1797425204.7649534
+    }
+  ]
+}
